@@ -1,0 +1,56 @@
+move_to_height:
+  target:
+    entity:
+      integration: linak_desk_plus
+      domain: cover
+  fields:
+    height:
+      required: true
+      example: 110
+      selector:
+        number:
+          min: 60
+          max: 130
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box
+
+goto_memory:
+  target:
+    entity:
+      integration: linak_desk_plus
+      domain: cover
+  fields:
+    slot:
+      required: true
+      example: 1
+      selector:
+        number:
+          min: 1
+          max: 4
+          mode: box
+
+save_memory:
+  target:
+    entity:
+      integration: linak_desk_plus
+      domain: cover
+  fields:
+    slot:
+      required: true
+      example: 1
+      selector:
+        number:
+          min: 1
+          max: 4
+          mode: box
+    height:
+      required: false
+      example: 110
+      selector:
+        number:
+          min: 60
+          max: 130
+          step: 0.1
+          unit_of_measurement: cm
+          mode: box

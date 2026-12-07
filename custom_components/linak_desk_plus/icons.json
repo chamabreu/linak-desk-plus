@@ -1,0 +1,25 @@
+{
+  "entity": {
+    "button": {
+      "connect": { "default": "mdi:bluetooth-connect" },
+      "disconnect": { "default": "mdi:bluetooth-off" },
+      "goto_memory": { "default": "mdi:arrow-collapse-vertical" },
+      "save_memory": { "default": "mdi:content-save" }
+    },
+    "cover": {
+      "desk": { "default": "mdi:desk" }
+    },
+    "number": {
+      "target_height": { "default": "mdi:arrow-up-down" },
+      "memory": { "default": "mdi:numeric" }
+    },
+    "sensor": {
+      "height": { "default": "mdi:arrow-up-down" }
+    }
+  },
+  "services": {
+    "move_to_height": { "service": "mdi:arrow-up-down" },
+    "goto_memory": { "service": "mdi:arrow-collapse-vertical" },
+    "save_memory": { "service": "mdi:content-save" }
+  }
+}

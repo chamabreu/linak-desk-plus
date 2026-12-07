@@ -1,0 +1,89 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Gerät ist bereits eingerichtet",
+      "no_devices_found": "Keine neuen Tische gefunden. Tisch in den Kopplungsmodus versetzen: Bluetooth-Taste am Bedienteil ~3 s halten, bis sie blinkt."
+    },
+    "error": {
+      "auth_failed": "Kopplung mit dem Tisch fehlgeschlagen. Tisch in den Kopplungsmodus versetzen und erneut versuchen.",
+      "cannot_connect": "Verbindung fehlgeschlagen. Tisch in den Kopplungsmodus versetzen und sicherstellen, dass kein anderes Gerät (App, PC) verbunden ist.",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "data": {
+          "address": "Gerät"
+        },
+        "data_description": {
+          "address": "Das Bluetooth-Gerät des Tisches."
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "connect": {
+        "name": "Verbinden"
+      },
+      "disconnect": {
+        "name": "Trennen"
+      },
+      "goto_memory": {
+        "name": "Zu Speicher {slot} fahren"
+      },
+      "save_memory": {
+        "name": "Aktuelle Höhe in Speicher {slot} sichern"
+      }
+    },
+    "number": {
+      "target_height": {
+        "name": "Zielhöhe"
+      },
+      "memory": {
+        "name": "Speicher {slot}"
+      }
+    },
+    "sensor": {
+      "height": {
+        "name": "Höhe"
+      }
+    }
+  },
+  "services": {
+    "move_to_height": {
+      "name": "Auf Höhe fahren",
+      "description": "Fährt den Tisch auf eine absolute Höhe.",
+      "fields": {
+        "height": {
+          "name": "Höhe",
+          "description": "Zielhöhe in cm."
+        }
+      }
+    },
+    "goto_memory": {
+      "name": "Speicherposition anfahren",
+      "description": "Fährt den Tisch auf eine im Bedienteil gespeicherte Position.",
+      "fields": {
+        "slot": {
+          "name": "Speicherplatz",
+          "description": "Speicherplatz (1-4)."
+        }
+      }
+    },
+    "save_memory": {
+      "name": "Speicherposition sichern",
+      "description": "Speichert eine Höhe in einem Speicherplatz des Bedienteils.",
+      "fields": {
+        "slot": {
+          "name": "Speicherplatz",
+          "description": "Speicherplatz (1-4)."
+        },
+        "height": {
+          "name": "Höhe",
+          "description": "Höhe in cm. Standard: aktuelle Höhe."
+        }
+      }
+    }
+  }
+}

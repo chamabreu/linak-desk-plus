@@ -1,0 +1,89 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured",
+      "no_devices_found": "No unconfigured desks found. Put the desk into pairing mode: hold the Bluetooth button on the controller for ~3 s until it blinks."
+    },
+    "error": {
+      "auth_failed": "Pairing with the desk failed. Put the desk into pairing mode and try again.",
+      "cannot_connect": "Cannot connect. Put the desk into pairing mode and make sure no other device (phone app, PC) is connected to it.",
+      "unknown": "Unexpected error"
+    },
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "data": {
+          "address": "Device"
+        },
+        "data_description": {
+          "address": "The Bluetooth device for the desk."
+        }
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "connect": {
+        "name": "Connect"
+      },
+      "disconnect": {
+        "name": "Disconnect"
+      },
+      "goto_memory": {
+        "name": "Go to memory {slot}"
+      },
+      "save_memory": {
+        "name": "Save current height to memory {slot}"
+      }
+    },
+    "number": {
+      "target_height": {
+        "name": "Target height"
+      },
+      "memory": {
+        "name": "Memory {slot}"
+      }
+    },
+    "sensor": {
+      "height": {
+        "name": "Height"
+      }
+    }
+  },
+  "services": {
+    "move_to_height": {
+      "name": "Move to height",
+      "description": "Moves the desk to an absolute height.",
+      "fields": {
+        "height": {
+          "name": "Height",
+          "description": "Target height in cm."
+        }
+      }
+    },
+    "goto_memory": {
+      "name": "Go to memory position",
+      "description": "Moves the desk to a memory position stored in the controller.",
+      "fields": {
+        "slot": {
+          "name": "Slot",
+          "description": "Memory slot (1-4)."
+        }
+      }
+    },
+    "save_memory": {
+      "name": "Save memory position",
+      "description": "Stores a height in a memory slot of the desk controller.",
+      "fields": {
+        "slot": {
+          "name": "Slot",
+          "description": "Memory slot (1-4)."
+        },
+        "height": {
+          "name": "Height",
+          "description": "Height in cm. Defaults to the current height."
+        }
+      }
+    }
+  }
+}
