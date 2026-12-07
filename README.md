@@ -146,3 +146,8 @@ offers as an update.
   whose structure and movement logic this integration follows.
 - [`linak-controller`](https://github.com/rhyst/linak-controller), for the
   DPG protocol details.
+
+## License
+
+[Apache License 2.0](LICENSE). Parts are derived from Home Assistant core
+(Apache-2.0) and the `idasen` library (MIT); see [NOTICE](NOTICE).
